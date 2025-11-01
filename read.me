@@ -1,0 +1,28 @@
+# Banco de Dados: Loja de Cupcakes (PostgreSQL)
+
+Este repositório contém o esquema do banco de dados para a loja virtual de cupcakes, modelado em PostgreSQL.
+
+## Objetivo
+
+Gerenciar usuários, produtos, e o ciclo de vida completo de pedidos (do carrinho ao histórico de vendas).
+
+## Tecnologias
+
+* **SGBD:** PostgreSQL
+* **Controle de Versão:** Git
+
+## Estrutura do Projeto
+
+* `/sql`: Contém todos os scripts SQL (criação de tabelas, inserções, procedures, etc.).
+* `/docs`: Documentação do modelo (Diagrama ER, regras de negócio).
+
+## Como Iniciar
+
+1.  Garanta que o PostgreSQL esteja instalado e funcionando.
+2.  Crie um novo banco de dados (ex: `cupcakes_db`).
+3.  Execute o script de criação:
+
+    ```bash
+    # Exemplo: Se estiver usando o psql
+    psql -U seu_usuario -d cupcakes_db -f sql/01_schema_creation.sql
+    ```
